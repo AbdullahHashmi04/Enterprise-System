@@ -1,0 +1,10 @@
+servlets\SuppliersInsertServlet.class
+dBHandlers\CredentialDBHandler.class
+servlets\AuthenticationServlet.class
+servlets\ShipmentsInsertServlet.class
+servlets\PartsInsertServlet.class
+servlets\JobsInsertServlet.class
+servlets\ClientUserServlet.class
+servlets\RootUserServlet.class
+dBHandlers\ProjectDBHandler.class
+servlets\AccountantUserServlet.class

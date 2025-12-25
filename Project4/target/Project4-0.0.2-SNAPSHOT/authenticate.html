@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Main Page</title>
+<style>
+@charset "UTF-8";
+body{
+	margin:0px;
+	padding: 0px;
+}
+.Container{
+	background-color : Black;
+	height : 100vh;
+}
+#Heading{
+	color:yellow;
+	Padding-top: 70px;
+	Padding-left : 300px;
+}
+.Description{
+	color:#08CB00;
+	font-size:30px;
+	padding-left:170px;
+}
+.Authenicate-Text{
+	color:Red;
+	font-size:30px;
+	padding-left:500px;
+	padding-bottom:10px;
+}
+.Form{
+	padding-top:80px;
+	padding-left:500px;
+	padding-bottom:70px;
+}
+.Label-txt{
+	color:yellow;
+}
+#fname{
+	margin-left:30px;
+}
+#password{
+	margin-left:38px;
+}
+.Ath-btn{
+	margin-top:40px;
+	margin-left:80px;
+	background-color:Black;
+	color:#08CB00;
+	font-size:20px;
+} 
+
+#authentication-container{
+	background-color : blue;
+}
+#Authentication-heading{
+	color:Yellow;
+}
+</style>
+</head>
+<body>
+<div class="Container">
+<h1 id="Heading">Welcome to the Fall 2025 Project 4 Enterprise System</h1>
+<span class="Description">
+A Servlet/JSP-based Multi-tiered Enterprise Application Using a Tomcat Container</span>
+<div class="Authenicate-Text">
+<p>-User Authentication Page</p>
+</div><hr>
+<div class="Form">
+<form action="authenticationServlet" method="get">
+  <label for="fname" class="Label-txt">UserName</label>
+  <input type="text" id="fname" name="fname" required>
+  <br><br>
+
+  <label for="password" class="Label-txt">Password</label>
+  <input type="password" id="password" name="password" required><br>
+  
+  <Button class="Ath-btn" type="submit">Click to Authenticate</Button>
+  
+</form></div>
+<hr>
+</div>
+</body>
+</html>
